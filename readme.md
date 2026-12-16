@@ -6,7 +6,7 @@
 
 ## How to use
 1. Setup Appium
-    - Read [a setup guide](http://appium.io/docs/en/about-appium/getting-started/?lang=en)
+    - Read [a setup guide](https://appium.io/docs/en/latest/quickstart/?lang=en)
 2. Install `appium_console`
     ```bash
     gem uninstall appium_lib
